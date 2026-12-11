@@ -1,0 +1,25 @@
+{
+  "name": "qiwang-product-list-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "企望产品列表 · Express + SQLite 后端 API",
+  "main": "src/app.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "seed": "node src/seed.js",
+    "db:inspect": "node src/seed.js --inspect"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "allowScripts": {
+    "better-sqlite3": true
+  }
+}
